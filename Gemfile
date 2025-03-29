@@ -65,3 +65,8 @@ group :test do
 end
 
 gem "authentication-zero", "~> 4.0"
+
+gem "view_component", "~> 3.21"
+gem "view_component-contrib", "~> 0.2.4"
+
+gem "dry-initializer", "~> 3.2"
